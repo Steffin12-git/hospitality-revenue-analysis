@@ -1,6 +1,6 @@
 # 🏨 Hospitality Revenue Analysis Dashboard
 
-A data-driven business intelligence dashboard to help AtliQ Grands reclaim their market position in the Indian hospitality industry by optimizing pricing, understanding customer behavior, and identifying revenue leakages.
+A Power BI dashboard that analyses three months of hotel bookings (May to July) for occupancy, room rates, cancellations and revenue, with recommendations for pricing and policy. AtliQ Grands is a fictional hotel chain used as a practice case.
 
 ---
 
@@ -8,18 +8,18 @@ A data-driven business intelligence dashboard to help AtliQ Grands reclaim their
 
 ### 📌 **Problem Statement**
 
-AtliQ Grands, a prestigious chain of five-star hotels across India, has been facing **declining revenue and market share** in both the luxury and business segments. With **increased competition** and **inefficient decision-making**, their management identified the need for **Business Intelligence** to guide their strategic initiatives.
+In this practice case, AtliQ Grands, a fictional chain of five-star hotels across India, has been facing **declining revenue and market share** in both the luxury and business segments. With **increased competition** and **inefficient decision-making**, their management identified the need for **Business Intelligence** to guide their strategic initiatives.
 
 However, lacking an internal analytics team, they outsourced this critical task to a data service provider.
 
 ---
 
-### 🎯 **Your Task as a Data Analyst**
+### 🎯 **Project Scope**
 
 This project is part of the [Codebasics Resume Project Challenge – Hospitality Domain](https://codebasics.io/challenges/codebasics-resume-project-challenge/4).  
 Dataset and project brief are sourced from the same platform.
 
-You were hired to:
+Work completed:
 
 1. **Develop key metrics** that reflect the performance of the hotel properties.
 2. **Build an insightful Power BI dashboard** based on a stakeholder-approved mock-up.
@@ -170,26 +170,26 @@ Data consists of 5 tables structured in a star schema:
 ---
 
 ### 2. 🛡️ **Price Shielding via Private Offers**
-- *Insight*: Visible public discounts are vulnerable to scraping by OTA bots.
-- *Action*: Offer **hidden coupons** and loyalty-based pricing to avoid exposing strategy to competitors.
+- *Assumption (not measured in this data)*: Competitors and booking sites can see public discounts.
+- *Action*: Test **hidden coupons** and loyalty-based pricing to avoid exposing strategy to competitors.
 
 ---
 
-### 3. 💸 **Luxury Drives Revenue, Not Volume**
-- *Insight*: 62% of revenue comes from Luxury hotels despite fewer properties.
-- *Action*: **Upsell** from Business to Luxury using package deals or bundled experiences.
+### 3. 💸 **Luxury Revenue Is in Line With the Number of Hotels**
+- *Insight*: Luxury hotels earn 62% of revenue and make up 16 of the 25 properties (64%).
+- *Action*: Test **upselling offers** and package deals that encourage guests to choose higher room categories.
 
 ---
 
-### 4. ❌ **Cancellations & No-Shows Are Platform-Specific**
-- *Insight*: Platforms like *Tripster* show lower Realisation %, indicating higher booking drop-offs.
-- *Action*: Optimize OTA partnerships or enforce stricter cancellation policies for certain platforms.
+### 4. ❌ **Cancellations Are Similar on Every Platform**
+- *Insight*: About 25% of bookings are cancelled and 5% are no-shows. Cancellation rates stay between 24.3% and 25.0% on every platform.
+- *Action*: Review the cancellation policy once for all booking channels. The data does not support action against a single platform.
 
 ---
 
-### 5. 🏆 **Mumbai & Hyderabad Are Top Performers**
-- *Insight*: Properties in these cities consistently outperform in RevPAR and Occupancy.
-- *Action*: Use them as **benchmark properties** to replicate success across the chain.
+### 5. 🏆 **Mumbai Leads on Revenue, Delhi on Occupancy**
+- *Insight*: Mumbai has the highest revenue and RevPAR (about 8,907). Delhi has the highest occupancy (60.5%). Hyderabad has the lowest RevPAR (about 5,414).
+- *Action*: Use Mumbai as the **benchmark** for pricing and Delhi for occupancy. Review pricing in Hyderabad.
 
 ---
 
